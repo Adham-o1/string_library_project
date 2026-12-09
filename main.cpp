@@ -10,7 +10,10 @@ int main()
 
     string1.setValue("Adham Hossam Mohamed");
 
-    cout << clsString::invertLetterCase('A') << endl;
+    cout << string1.countWords() << endl;
+    cout << string1.reverseWordsInString() << endl;
+    cout << string1.stringToLower() << endl;
+    cout << string1.stringToUpper() << endl;
 
     return 0;
 }
